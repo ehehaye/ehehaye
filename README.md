@@ -53,7 +53,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/ehehaye/agentscope-vue"><b>agentscope-vue</b></a></td>
-      <td><a href="https://ehehaye.github.io/agentscope-vue/setup">ehehaye.github.io/agentscope-vue</a></td>
+      <td><a href="https://as-vue.3mo.me/setup">as-vue.3mo.me</a></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehehaye/agentscope-vue?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/ehehaye/agentscope-vue?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/ehehaye/agentscope-vue?style=flat-square&labelColor=343b41"/></td>
