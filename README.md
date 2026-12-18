@@ -21,6 +21,7 @@
   <thead align="center">
     <tr border: none;>
       <td><b>🎁 Projects</b></td>
+      <td><b>🌐 Website</b></td>
       <td><b>⭐ Stars</b></td>
       <td><b>📚 Forks</b></td>
       <td><b>🛎 Issues</b></td>
@@ -30,6 +31,7 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/ehehaye/vue3-amap"><b>vue3-amap</b></a></td>
+      <td><a href="https://amap.3mo.me">amap.3mo.me</a></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehehaye/vue3-amap?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/ehehaye/vue3-amap?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/ehehaye/vue3-amap?style=flat-square&labelColor=343b41"/></td>
@@ -37,6 +39,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/ehehaye/vuetify-admin"><b>vuetify-admin</b></a></td>
+      <td><a href="https://vuetify.3mo.me">vuetify.3mo.me</a></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehehaye/vuetify-admin?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/ehehaye/vuetify-admin?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/ehehaye/vuetify-admin?style=flat-square&labelColor=343b41"/></td>
@@ -44,6 +47,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/ehehaye/vant-weapp-dynamic-form"><b>vant-weapp-dynamic-form</b></a></td>
+      <td>—</td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehehaye/vant-weapp-dynamic-form?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/ehehaye/vant-weapp-dynamic-form?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/ehehaye/vant-weapp-dynamic-form?style=flat-square&labelColor=343b41"/></td>
@@ -51,6 +55,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/ehehaye/agentscope-vue"><b>agentscope-vue</b></a></td>
+      <td><a href="https://ehehaye.github.io/agentscope-vue/setup">ehehaye.github.io/agentscope-vue</a></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehehaye/agentscope-vue?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/ehehaye/agentscope-vue?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/ehehaye/agentscope-vue?style=flat-square&labelColor=343b41"/></td>
@@ -58,6 +63,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/ehehaye/visualization"><b>visualization</b></a></td>
+      <td><a href="https://visual.3mo.me">visual.3mo.me</a></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/ehehaye/visualization?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/ehehaye/visualization?style=flat-square&labelColor=343b41"/></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/ehehaye/visualization?style=flat-square&labelColor=343b41"/></td>
